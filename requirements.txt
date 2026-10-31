@@ -1,0 +1,4 @@
+# Se instalan sobre la imagen de Airflow 2.9.3 usando su archivo de constraints (ver Dockerfile).
+# pandas y requests ya vienen "pinneados" por Airflow; psycopg2 viene con el provider de postgres.
+pandas
+requests

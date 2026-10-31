@@ -1,0 +1,16 @@
+﻿     dag_id      |          tabla_destino           | filas_leidas | filas_cargadas | filas_rechazadas | pct_rechazo | pct_nulos | duracion_seg_total 
+-----------------+----------------------------------+--------------+----------------+------------------+-------------+-----------+--------------------
+ dag_indicadores | mart.kpi_05_efecto_feriado       |              |              7 |                  |             |           |               0.03
+ dag_indicadores | mart.kpi_04_dispersion_variedad  |              |            177 |                  |             |           |               0.03
+ dag_indicadores | mart.kpi_03_indice_regional      |              |             34 |                  |             |           |               0.04
+ dag_indicadores | mart.kpi_02_variacion_interanual |              |            177 |                  |             |           |               0.04
+ dag_indicadores | mart.kpi_01_precio_variedad_anio |              |            177 |                  |             |           |               0.05
+ dag_indicadores | dw.fact_precio_uva               |         1271 |                |                  |             |           |               0.05
+ dag_ckan_uva    | dw.fact_precio_uva               |              |           1271 |                  |             |           |               0.07
+ dag_ckan_uva    | staging.uva_precios              |         1444 |           1271 |                0 |        0.00 |      0.00 |               0.38
+ dag_ckan_uva    | raw.uva_odepa                    |         1444 |           1444 |                  |             |           |               7.27
+ dag_indicadores | mart.kpi_05_efecto_feriado       |              |              7 |                  |             |           |               0.04
+ dag_indicadores | mart.kpi_04_dispersion_variedad  |              |            177 |                  |             |           |               0.04
+ dag_indicadores | mart.kpi_03_indice_regional      |              |             34 |                  |             |           |               0.04
+(12 rows)
+

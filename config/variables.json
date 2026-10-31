@@ -1,0 +1,10 @@
+{
+  "ckan_base_url": "https://datos.gob.cl/api/3/action",
+  "ckan_dataset_id": "precios-uva-vinificacion",
+  "ckan_dataset_query": "Precios de Uva para Vinificación",
+  "ckan_page_size": "1000",
+  "ckan_column_map": "{}",
+  "feriados_url_template": "https://date.nager.at/api/v3/PublicHolidays/{anio}/CL",
+  "feriados_anio_inicio": "2020",
+  "http_timeout_seg": "30"
+}

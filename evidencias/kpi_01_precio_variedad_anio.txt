@@ -1,0 +1,181 @@
+﻿ anio |            variedad            |     unidad      | n_registros | precio_prom | precio_min | precio_max | representativo |         calculado_en          
+------+--------------------------------+-----------------+-------------+-------------+------------+------------+----------------+-------------------------------
+ 2026 | BLANCA OVOIDE                  | SIN INFORMACION |           2 |      235.00 |     220.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | RIESLING                       | SIN INFORMACION |           4 |      480.25 |     373.00 |     516.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | SYRAH (SIRAH)                  | SIN INFORMACION |          16 |      342.38 |     200.00 |     733.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | TORONTEL BLANCA                | SIN INFORMACION |           5 |      154.00 |     120.00 |     170.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | VIOGNIER                       | SIN INFORMACION |           4 |      327.00 |     288.00 |     430.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | CARIGNAN (CARINENA)            | SIN INFORMACION |           2 |      305.00 |     150.00 |     460.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | VIOGNIER                       | SIN INFORMACION |           6 |      340.83 |     250.00 |     446.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | MERLOT (T)                     | SIN INFORMACION |          11 |      255.64 |     150.00 |     437.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | CINSAULT                       | SIN INFORMACION |           1 |      120.00 |     120.00 |     120.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | PAIS - MISSION, CRIOLLA        | SIN INFORMACION |          16 |       93.44 |      70.00 |     200.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | SAUVIGNON VERT (FRIULANO)      | SIN INFORMACION |           1 |      347.00 |     347.00 |     347.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | SEMILLON (B)                   | SIN INFORMACION |           1 |      130.00 |     130.00 |     130.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | CORINTO                        | SIN INFORMACION |           2 |      260.00 |     250.00 |     270.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | BLANCA OVOIDE                  | SIN INFORMACION |           2 |      140.00 |     140.00 |     140.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | CARMENERE                      | SIN INFORMACION |          21 |      317.57 |     180.00 |    1062.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | CARMENERE                      | SIN INFORMACION |          20 |      238.60 |     110.00 |     580.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | MOSCATEL DE ALEJANDRIA         | SIN INFORMACION |          29 |      278.62 |     200.00 |     310.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2022 | ROUSSANNE                      | SIN INFORMACION |           1 |      835.00 |     835.00 |     835.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | SAUVIGNON GRIS (ROSE)          | SIN INFORMACION |           2 |      350.00 |     350.00 |     350.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | PINOT NEGRO (NOIR)             | SIN INFORMACION |           9 |      515.33 |     250.00 |    1098.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | PEDRO JIMENEZ                  | SIN INFORMACION |           1 |      180.00 |     180.00 |     180.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | CARMENERE                      | SIN INFORMACION |          23 |      403.78 |     200.00 |    1066.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2021 | GEWURSTRAMINER                 | SIN INFORMACION |           1 |      288.00 |     288.00 |     288.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | MERLOT (T)                     | SIN INFORMACION |          14 |      183.86 |     100.00 |     338.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2022 | MOSCATEL ROSADA (PASTILLA)     | SIN INFORMACION |           1 |      300.00 |     300.00 |     300.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | ITALIA                         | SIN INFORMACION |           8 |      256.25 |     200.00 |     310.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | PINOT BLANC                    | SIN INFORMACION |           1 |      334.00 |     334.00 |     334.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | CHASSELAS                      | SIN INFORMACION |           8 |      267.50 |     250.00 |     310.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | CABERNET SAUVIGNON             | SIN INFORMACION |          15 |      244.67 |     150.00 |     500.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | RIESLING                       | SIN INFORMACION |           1 |      200.00 |     200.00 |     200.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | CARIGNAN (CARINENA)            | SIN INFORMACION |           3 |      300.00 |     200.00 |     400.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | PETIT VERDOT                   | SIN INFORMACION |           9 |      805.56 |     238.00 |    1180.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | GEWURSTRAMINER                 | SIN INFORMACION |           4 |      634.00 |     556.00 |     660.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | SYRAH (SIRAH)                  | SIN INFORMACION |           5 |      377.00 |     182.00 |     843.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | MARSANNE                       | SIN INFORMACION |           1 |      500.00 |     500.00 |     500.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | SAUVIGNON VERT (FRIULANO)      | SIN INFORMACION |           1 |      400.00 |     400.00 |     400.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | GEWURSTRAMINER                 | SIN INFORMACION |           1 |      342.00 |     342.00 |     342.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | CABERNET FRANC                 | SIN INFORMACION |           2 |      325.00 |     170.00 |     480.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | SEMILLON (B)                   | SIN INFORMACION |           2 |      170.00 |     160.00 |     180.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | SAUVIGNON VERT (FRIULANO)      | SIN INFORMACION |           1 |      316.00 |     316.00 |     316.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | CHARDONNAY (B)                 | SIN INFORMACION |          16 |      301.06 |     200.00 |     545.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | SAUVIGNON BLANC (FUME)         | SIN INFORMACION |          19 |      296.21 |     120.00 |     350.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | SYRAH (SIRAH)                  | SIN INFORMACION |          11 |      241.45 |     180.00 |     500.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | PETIT VERDOT                   | SIN INFORMACION |           2 |      214.00 |     202.00 |     226.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | PETITE SYRAH                   | SIN INFORMACION |           2 |      285.00 |     220.00 |     350.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | PAIS - MISSION, CRIOLLA        | SIN INFORMACION |          21 |      122.62 |      80.00 |     140.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2021 | PAIS - MISSION, CRIOLLA        | SIN INFORMACION |          16 |      120.00 |     100.00 |     140.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | MERLOT (T)                     | SIN INFORMACION |          11 |      146.55 |      90.00 |     361.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2022 | PETITE SYRAH                   | SIN INFORMACION |           1 |      261.00 |     261.00 |     261.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | PETIT VERDOT                   | SIN INFORMACION |           4 |      300.00 |     180.00 |     420.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | CHARDONNAY (B)                 | SIN INFORMACION |          11 |      307.27 |     120.00 |     400.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | PEDRO JIMENEZ                  | SIN INFORMACION |           1 |      120.00 |     120.00 |     120.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | MALBEC                         | SIN INFORMACION |           8 |      331.00 |     210.00 |     466.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | RIESLING                       | SIN INFORMACION |           1 |      302.00 |     302.00 |     302.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | CARIGNAN (CARINENA)            | SIN INFORMACION |           3 |      266.67 |     100.00 |     400.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | CHARDONNAY (B)                 | SIN INFORMACION |          12 |      354.17 |     220.00 |     500.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | MALBEC                         | SIN INFORMACION |           4 |      309.50 |     200.00 |     488.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | PAIS - MISSION, CRIOLLA        | SIN INFORMACION |          23 |      135.52 |     120.00 |     197.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2020 | CHARDONNAY (B)                 | SIN INFORMACION |           3 |      270.00 |     190.00 |     340.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | CHARDONNAY (B)                 | SIN INFORMACION |          14 |      195.50 |     100.00 |     417.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | TINTORERAS                     | SIN INFORMACION |           5 |      258.00 |     240.00 |     300.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | CABERNET SAUVIGNON             | SIN INFORMACION |          34 |      433.03 |     200.00 |    1145.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2021 | SAUVIGNON VERT (FRIULANO)      | SIN INFORMACION |           1 |      400.00 |     400.00 |     400.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | MERLOT (T)                     | SIN INFORMACION |          23 |      260.39 |     200.00 |     450.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2021 | MOSCATEL ROSADA                | SIN INFORMACION |           4 |      160.00 |     120.00 |     230.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | MOSCATEL ROSADA                | SIN INFORMACION |           3 |      216.00 |     160.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | GEWURSTRAMINER                 | SIN INFORMACION |           1 |      330.00 |     330.00 |     330.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | CABERNET SAUVIGNON             | SIN INFORMACION |          19 |      222.63 |     170.00 |     500.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | CHASSELAS                      | SIN INFORMACION |           6 |      153.33 |     120.00 |     180.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | MOSCATEL DE ALEJANDRIA         | SIN INFORMACION |          12 |      172.50 |     140.00 |     240.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2026 | SEMILLON (B)                   | SIN INFORMACION |           2 |      235.00 |     220.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | SEMILLON (B)                   | SIN INFORMACION |           1 |      170.00 |     170.00 |     170.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | MOURVEDRE (MONASTRELL, MATARO) | SIN INFORMACION |           1 |      467.00 |     467.00 |     467.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | PINOT GRIS                     | SIN INFORMACION |           2 |      338.50 |     329.00 |     348.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | MOSCATEL DE ALEJANDRIA         | SIN INFORMACION |          23 |      158.04 |     120.00 |     180.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2026 | MALBEC                         | SIN INFORMACION |           8 |      262.50 |     150.00 |     480.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | MOSCATEL ROSADA                | SIN INFORMACION |           2 |      160.00 |     120.00 |     200.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | BLANCA OVOIDE                  | SIN INFORMACION |           1 |      250.00 |     250.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | CARIGNAN (CARINENA)            | SIN INFORMACION |           3 |      216.67 |     180.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | SAUVIGNON BLANC (FUME)         | SIN INFORMACION |           4 |      242.50 |     200.00 |     330.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | MOSCATEL DE ALEJANDRIA         | SIN INFORMACION |          15 |      226.67 |     180.00 |     280.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2022 | VIOGNIER                       | SIN INFORMACION |          10 |      371.90 |     200.00 |     577.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | MOSCATEL DE AUSTRIA            | SIN INFORMACION |           1 |      170.00 |     170.00 |     170.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | PINOT NEGRO (NOIR)             | SIN INFORMACION |           8 |      311.25 |     220.00 |     500.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | MOSCATEL ROSADA (PASTILLA)     | SIN INFORMACION |           3 |      160.00 |     150.00 |     170.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | CARMENERE                      | SIN INFORMACION |          11 |      187.00 |     100.00 |     450.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | SEMILLON (B)                   | SIN INFORMACION |           1 |      250.00 |     250.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | TORONTEL BLANCA                | SIN INFORMACION |           4 |      115.00 |     100.00 |     130.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | SAUVIGNON BLANC (FUME)         | SIN INFORMACION |          19 |      317.84 |     210.00 |     514.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | MOURVEDRE (MONASTRELL, MATARO) | SIN INFORMACION |           1 |      220.00 |     220.00 |     220.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | CARMENERE                      | SIN INFORMACION |           1 |      340.00 |     340.00 |     340.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | CINSAULT                       | SIN INFORMACION |           2 |      185.00 |      70.00 |     300.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | TINTORERAS                     | SIN INFORMACION |           5 |      320.00 |     220.00 |     430.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | CINSAULT                       | SIN INFORMACION |           2 |      260.00 |     200.00 |     320.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | CABERNET FRANC                 | SIN INFORMACION |           2 |       90.00 |      90.00 |      90.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | SAUVIGNON VERT (FRIULANO)      | SIN INFORMACION |           2 |      377.00 |     348.00 |     406.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | SYRAH (SIRAH)                  | SIN INFORMACION |          15 |      248.67 |     100.00 |     562.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2022 | MOSCATEL DE ALEJANDRIA         | SIN INFORMACION |          13 |      201.54 |     130.00 |     300.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2026 | CARMENERE                      | SIN INFORMACION |          12 |      241.25 |     150.00 |     435.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | TORONTEL BLANCA                | SIN INFORMACION |           5 |      146.00 |     120.00 |     160.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | TEMPRANILLO                    | SIN INFORMACION |           2 |      110.00 |     100.00 |     120.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | MOSCATEL ROSADA (PASTILLA)     | SIN INFORMACION |           2 |      145.00 |     140.00 |     150.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | TORONTEL BLANCA                | SIN INFORMACION |           3 |      233.33 |     200.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | CABERNET FRANC                 | SIN INFORMACION |           2 |      419.00 |     419.00 |     419.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | CHARDONNAY (B)                 | SIN INFORMACION |          19 |      373.74 |     300.00 |     521.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | ITALIA                         | SIN INFORMACION |           1 |      180.00 |     180.00 |     180.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | BLANCA OVOIDE                  | SIN INFORMACION |           1 |      160.00 |     160.00 |     160.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | MARSELAN                       | SIN INFORMACION |           3 |      626.00 |     626.00 |     626.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | CINSAULT                       | SIN INFORMACION |           5 |      325.00 |     130.00 |     835.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | PINOT NEGRO (NOIR)             | SIN INFORMACION |           3 |      518.00 |     181.00 |     843.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | PEDRO JIMENEZ                  | SIN INFORMACION |           2 |      112.50 |     100.00 |     125.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | PINOT NEGRO (NOIR)             | SIN INFORMACION |           1 |      344.00 |     344.00 |     344.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | CHARDONNAY (B)                 | SIN INFORMACION |          18 |      287.56 |     179.00 |     467.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2021 | TINTORERAS                     | SIN INFORMACION |           7 |      210.14 |     200.00 |     230.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | RIESLING                       | SIN INFORMACION |           2 |      323.00 |     323.00 |     323.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | CABERNET FRANC                 | SIN INFORMACION |           4 |      456.75 |     261.00 |     522.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | CABERNET FRANC                 | SIN INFORMACION |           1 |      426.00 |     426.00 |     426.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | MERLOT (T)                     | SIN INFORMACION |           5 |      274.80 |     184.00 |     550.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | SEMILLON (B)                   | SIN INFORMACION |           7 |      284.57 |     140.00 |     408.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | MARSANNE                       | SIN INFORMACION |           1 |      371.00 |     371.00 |     371.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | CHASSELAS                      | SIN INFORMACION |           2 |      215.00 |     180.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | MOSCATEL DE ALEJANDRIA         | SIN INFORMACION |           3 |      136.67 |     100.00 |     180.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | CABERNET FRANC                 | SIN INFORMACION |           3 |      302.33 |     220.00 |     467.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | SAUVIGNON BLANC (FUME)         | SIN INFORMACION |          21 |      190.05 |      90.00 |     380.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2026 | SAUVIGNON VERT (FRIULANO)      | SIN INFORMACION |           3 |      342.33 |     327.00 |     350.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | PINOT MEUNIER                  | SIN INFORMACION |           1 |      502.00 |     502.00 |     502.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | RIESLING                       | SIN INFORMACION |           2 |      424.00 |     348.00 |     500.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | BLANCA OVOIDE                  | SIN INFORMACION |           1 |      130.00 |     130.00 |     130.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | MERLOT (T)                     | SIN INFORMACION |          13 |      223.08 |     170.00 |     500.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | PEDRO JIMENEZ                  | SIN INFORMACION |           2 |      250.00 |     250.00 |     250.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | VIOGNIER                       | SIN INFORMACION |           2 |      338.50 |     329.00 |     348.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | PINOT GRIS                     | SIN INFORMACION |           1 |      342.00 |     342.00 |     342.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | CARIGNAN (CARINENA)            | SIN INFORMACION |           1 |      840.00 |     840.00 |     840.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | MALBEC                         | SIN INFORMACION |           3 |      190.67 |     100.00 |     372.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | ITALIA                         | SIN INFORMACION |           1 |      220.00 |     220.00 |     220.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | TINTORERAS                     | SIN INFORMACION |          18 |      113.33 |      90.00 |     170.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | PINOT GRIS                     | SIN INFORMACION |           2 |      293.50 |     270.00 |     317.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | RIESLING                       | SIN INFORMACION |           4 |      399.25 |     350.00 |     497.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | MOSCATEL ROSADA (PASTILLA)     | SIN INFORMACION |           1 |      230.00 |     230.00 |     230.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | PINOT NEGRO (NOIR)             | SIN INFORMACION |           7 |      294.57 |     215.00 |     464.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | MALBEC                         | SIN INFORMACION |           6 |      287.33 |     100.00 |     442.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | SAUVIGNON BLANC (FUME)         | SIN INFORMACION |          19 |      343.16 |     200.00 |     500.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2021 | PINOT BLANC                    | SIN INFORMACION |           2 |      615.00 |     500.00 |     730.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | CESAR N                        | SIN INFORMACION |           2 |      341.00 |     271.00 |     411.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | SAUVIGNON BLANC (FUME)         | SIN INFORMACION |          29 |      392.97 |     300.00 |     800.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | SAUVIGNON BLANC (FUME)         | SIN INFORMACION |          21 |      285.95 |     200.00 |     471.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | CARMENERE                      | SIN INFORMACION |          14 |      205.71 |     180.00 |     250.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2024 | CORINTO                        | SIN INFORMACION |           2 |      120.00 |     120.00 |     120.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | CABERNET SAUVIGNON             | SIN INFORMACION |           4 |      192.50 |     120.00 |     400.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | PAIS - MISSION, CRIOLLA        | SIN INFORMACION |          16 |      141.56 |     100.00 |     220.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2022 | SYRAH (SIRAH)                  | SIN INFORMACION |          15 |      499.73 |     180.00 |     820.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | CABERNET SAUVIGNON             | SIN INFORMACION |          13 |      267.85 |     119.00 |     580.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2020 | TINTORERAS                     | SIN INFORMACION |           4 |      205.75 |     173.00 |     230.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | PINOT NEGRO (NOIR)             | SIN INFORMACION |           9 |      217.67 |     100.00 |     350.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2020 | CABERNET SAUVIGNON             | SIN INFORMACION |           5 |      471.80 |     176.00 |    1433.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | MERLOT (T)                     | SIN INFORMACION |          19 |      235.11 |     180.00 |     467.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2025 | PAIS - MISSION, CRIOLLA        | SIN INFORMACION |          21 |      207.62 |     180.00 |     220.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2023 | TINTORERAS                     | SIN INFORMACION |          12 |      134.58 |      90.00 |     238.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2021 | CABERNET SAUVIGNON             | SIN INFORMACION |          26 |      257.50 |     180.00 |     925.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2022 | SANGIOVESE (NIELLUCCIO)        | SIN INFORMACION |           1 |      481.00 |     481.00 |     481.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | SYRAH (SIRAH)                  | SIN INFORMACION |          10 |      187.20 |     100.00 |     452.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2026 | CARIGNAN (CARINENA)            | SIN INFORMACION |           3 |      283.33 |     200.00 |     400.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | PINOT GRIS                     | SIN INFORMACION |           1 |      334.00 |     334.00 |     334.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | VIOGNIER                       | SIN INFORMACION |           3 |      133.33 |     100.00 |     150.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | TORONTEL BLANCA                | SIN INFORMACION |           7 |      160.00 |     140.00 |     180.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2021 | MALBEC                         | SIN INFORMACION |           3 |      306.33 |     200.00 |     467.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | SYRAH (SIRAH)                  | SIN INFORMACION |          13 |      262.77 |     150.00 |     426.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2026 | CINSAULT                       | SIN INFORMACION |           1 |      150.00 |     150.00 |     150.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | PINOT BLANC                    | SIN INFORMACION |           1 |      300.00 |     300.00 |     300.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | VIOGNIER                       | SIN INFORMACION |           5 |      322.40 |     220.00 |     350.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | TINTORERAS                     | SIN INFORMACION |          12 |      225.00 |     180.00 |     320.00 | SI             | 2026-10-22 22:50:43.372225+00
+ 2020 | CABERNET FRANC                 | SIN INFORMACION |           1 |      340.00 |     340.00 |     340.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2026 | PETIT VERDOT                   | SIN INFORMACION |           2 |      285.00 |     220.00 |     350.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2025 | TORONTEL BLANCA                | SIN INFORMACION |           5 |      240.00 |     200.00 |     280.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2023 | MOSCATEL ROSADA                | SIN INFORMACION |           1 |      170.00 |     170.00 |     170.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2022 | CARIGNAN (CARINENA)            | SIN INFORMACION |           4 |      556.50 |     400.00 |    1026.00 | NO             | 2026-10-22 22:50:43.372225+00
+ 2024 | GEWURSTRAMINER                 | SIN INFORMACION |           2 |      362.00 |     317.00 |     407.00 | NO             | 2026-10-22 22:50:43.372225+00
+(177 rows)
+

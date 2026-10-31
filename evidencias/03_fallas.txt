@@ -1,0 +1,10 @@
+﻿         registrado_en         |    dag_id    |   task_id   | intento |   tipo    |                                                          error                                                           
+-------------------------------+--------------+-------------+---------+-----------+--------------------------------------------------------------------------------------------------------------------------
+ 2026-10-22 22:50:01.854078+00 | dag_ckan_uva | validar_api |       5 | FALLA     | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(host='api-url-incorr
+ 2026-10-22 22:48:33.851083+00 | dag_ckan_uva | validar_api |       4 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(host='api-url-incorr
+ 2026-10-22 22:47:35.84398+00  | dag_ckan_uva | validar_api |       3 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(host='api-url-incorr
+ 2026-10-22 22:47:07.718796+00 | dag_ckan_uva | validar_api |       2 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(host='api-url-incorr
+ 2026-10-22 22:38:12.064248+00 | dag_feriados | validar_api |       5 | FALLA     | Error de red en https://apis.digital.gob.cl/fl/feriados/2026: HTTPSConnectionPool(host='apis.digital.gob.cl', port=443):
+ 2026-10-22 22:36:22.971346+00 | dag_feriados | validar_api |       4 | REINTENTO | Error de red en https://apis.digital.gob.cl/fl/feriados/2026: HTTPSConnectionPool(host='apis.digital.gob.cl', port=443):
+(6 rows)
+

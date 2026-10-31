@@ -1,0 +1,9 @@
+﻿       capa       | count 
+------------------+-------
+ raw              |  1444
+ staging          |  1271
+ dw               |  1271
+ feriados_staging |   136
+ dias_feriado_dw  |   136
+(5 rows)
+

@@ -1,0 +1,10 @@
+﻿         registrado_en         |    dag_id    |   task_id   | intento |   tipo    |                                                error                                                 
+-------------------------------+--------------+-------------+---------+-----------+------------------------------------------------------------------------------------------------------
+ 2026-10-22 23:12:32.147813+00 | dag_ckan_uva | validar_api |       3 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(
+ 2026-10-22 23:11:35.793679+00 | dag_ckan_uva | validar_api |       2 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(
+ 2026-10-22 23:11:13.586768+00 | dag_ckan_uva | validar_api |       1 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(
+ 2026-10-22 23:11:03.747093+00 | dag_ckan_uva | validar_api |       4 | FALLA     | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(
+ 2026-10-22 23:08:51.889299+00 | dag_ckan_uva | validar_api |       3 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(
+ 2026-10-22 23:08:08.606797+00 | dag_ckan_uva | validar_api |       2 | REINTENTO | Error de red en https://api-url-incorrecta.invalid/api/3/action/package_search: HTTPSConnectionPool(
+(6 rows)
+
