@@ -1,0 +1,57 @@
+# Extiende docker-compose.yml (Evaluación 2) agregando Metabase y su configuración automática DAR (Evaluación 3).
+services:
+  postgres:
+    environment:
+      BI_READER_PASSWORD: ${BI_READER_PASSWORD:?Falta BI_READER_PASSWORD en .env}
+
+  metabase:
+    image: metabase/metabase:latest
+    env_file: .env
+    environment:
+      MB_DB_TYPE: postgres
+      MB_DB_DBNAME: metabase
+      MB_DB_PORT: "5432"
+      MB_DB_USER: postgres
+      MB_DB_PASS: ${POSTGRES_PASSWORD:?Falta POSTGRES_PASSWORD en .env}
+      MB_DB_HOST: postgres
+      JAVA_TIMEZONE: America/Santiago
+      JAVA_OPTS: "-Xmx768m -Xms256m"
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  metabase-setup:
+    image: etl-uva-airflow:2.9.3
+    pull_policy: never
+    user: "0:0"
+    env_file: .env
+    entrypoint: ["python", "/opt/bi/setup_metabase.py"]
+    environment:
+      MB_URL: http://metabase:3000
+      PG_HOST: postgres
+      PG_PORT: "5432"
+      PG_DB: dw
+      PG_USER: bi_reader
+      PG_PASSWORD: ${BI_READER_PASSWORD:?Falta BI_READER_PASSWORD en .env}
+      MB_ADMIN_EMAIL: ${MB_ADMIN_EMAIL:-admin@ucm.cl}
+      MB_ADMIN_PASSWORD: ${MB_ADMIN_PASSWORD:?Falta MB_ADMIN_PASSWORD en .env}
+      QUERIES_DIR: /opt/bi/queries
+    volumes:
+      - ./bi:/opt/bi:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      metabase:
+        condition: service_started
+      airflow-init:
+        condition: service_completed_successfully
+    restart: "no"
+
+  airflow-webserver:
+    environment:
+      AIRFLOW__WEBSERVER__WORKERS: "1"
+    volumes:
+      - ./scripts:/opt/airflow/scripts:ro

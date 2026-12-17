@@ -1,0 +1,11 @@
+ anio_iso |     unidad      | n_semana_con_feriado | precio_prom_con_feriado | n_semana_sin_feriado | precio_prom_sin_feriado | diferencia_pct |        estado         |         calculado_en          
+----------+-----------------+----------------------+-------------------------+----------------------+-------------------------+----------------+-----------------------+-------------------------------
+     2020 | SIN INFORMACION |                   10 |                  210.00 |                   23 |                  414.13 |         -49.29 | CON EFECTO            | 2026-10-22 22:50:43.344778+00
+     2021 | SIN INFORMACION |                    7 |                  395.71 |                  183 |                  261.79 |          51.16 | CON EFECTO            | 2026-10-22 22:50:43.344778+00
+     2022 | SIN INFORMACION |                    1 |                  120.00 |                  277 |                  367.91 |         -67.38 | CON EFECTO            | 2026-10-22 22:50:43.344778+00
+     2023 | SIN INFORMACION |                   28 |                  148.36 |                  149 |                  242.50 |         -38.82 | CON EFECTO            | 2026-10-22 22:50:43.344778+00
+     2024 | SIN INFORMACION |                   21 |                  125.95 |                  164 |                  176.30 |         -28.56 | CON EFECTO            | 2026-10-22 22:50:43.344778+00
+     2025 | SIN INFORMACION |                    0 |                         |                  188 |                  257.30 |                | SIN DATOS SUFICIENTES | 2026-10-22 22:50:43.344778+00
+     2026 | SIN INFORMACION |                    4 |                  202.50 |                  166 |                  273.40 |         -25.93 | CON EFECTO            | 2026-10-22 22:50:43.344778+00
+(7 rows)
+

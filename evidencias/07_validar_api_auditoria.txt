@@ -1,0 +1,12 @@
+ audit_id |    dag_id    |    tarea    | intento | estado |                                     mensaje                                      | duracion_seg 
+----------+--------------+-------------+---------+--------+----------------------------------------------------------------------------------+--------------
+      236 | dag_ckan_uva | validar_api |       3 | ERROR  | ApiError: Error de red en https://api-url-incorrecta.invalid/api/3/action/packag |         6.11
+      235 | dag_ckan_uva | validar_api |       2 | ERROR  | ApiError: Error de red en https://api-url-incorrecta.invalid/api/3/action/packag |         6.09
+      229 | dag_ckan_uva | validar_api |       1 | ERROR  | ApiError: Error de red en https://api-url-incorrecta.invalid/api/3/action/packag |         6.12
+      227 | dag_ckan_uva | validar_api |       4 | ERROR  | ApiError: Error de red en https://api-url-incorrecta.invalid/api/3/action/packag |         6.10
+      226 | dag_ckan_uva | validar_api |       3 | ERROR  | ApiError: Error de red en https://api-url-incorrecta.invalid/api/3/action/packag |         6.10
+      225 | dag_ckan_uva | validar_api |       2 | ERROR  | ApiError: Error de red en https://api-url-incorrecta.invalid/api/3/action/packag |         6.11
+      224 | dag_ckan_uva | validar_api |       1 | ERROR  | ApiError: Error de red en https://api-url-incorrecta.invalid/api/3/action/packag |         6.12
+      186 | dag_feriados | validar_api |       1 | EXITO  | API OK                                                                           |         0.77
+(8 rows)
+

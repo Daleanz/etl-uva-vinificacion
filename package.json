@@ -1,0 +1,13 @@
+{
+  "name": "etl-uva-vinificacion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Guía de defensa E3 y diagnóstico del proyecto ETL Precios de Uva (Airflow + PostgreSQL + Metabase)",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js",
+    "start": "node server.js"
+  }
+}
