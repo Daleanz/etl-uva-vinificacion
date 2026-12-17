@@ -16,6 +16,9 @@ services:
       MB_DB_HOST: postgres
       JAVA_TIMEZONE: America/Santiago
       JAVA_OPTS: "-Xmx768m -Xms256m"
+      MB_LLM_OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      MB_LLM_OPENROUTER_API_BASE_URL: https://openrouter.ai/api
+      MB_LLM_METABOT_PROVIDER: openrouter/openrouter/free
     ports:
       - "3000:3000"
     depends_on:
@@ -49,6 +52,32 @@ services:
       airflow-init:
         condition: service_completed_successfully
     restart: "no"
+
+  bi-chat:
+    image: etl-uva-airflow:2.9.3
+    pull_policy: never
+    user: "0:0"
+    env_file: .env
+    entrypoint: ["python", "/opt/bi/chat_agent.py"]
+    environment:
+      PG_HOST: postgres
+      PG_PORT: "5432"
+      PG_DB: dw
+      PG_USER: bi_reader
+      PG_PASSWORD: ${BI_READER_PASSWORD:?Falta BI_READER_PASSWORD en .env}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openrouter/free}
+      CHAT_PORT: "8501"
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./bi:/opt/bi:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      airflow-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
 
   airflow-webserver:
     environment:
